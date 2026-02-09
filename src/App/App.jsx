@@ -1,10 +1,13 @@
-import { useState } from 'react'
-import './App.css'
+import React from 'react'
+import Header from '../Components/Home/Header'
 
-function App() {
-
+const App = () => {
   return (
-    <h1>Hello Movie</h1>
+    <div>
+       <div className="bg-black min-h-screen p-6">
+      <MovieSlider />
+    </div>
+    </div>
   )
 }
 
